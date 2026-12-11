@@ -1,0 +1,1 @@
+Put the raw evidence of the Milestone 2 validation experiment here: Vercel Analytics export (CSV + screenshot), form submissions export, payment dashboard export (personal data hidden), receipts for spend. Real data only.
