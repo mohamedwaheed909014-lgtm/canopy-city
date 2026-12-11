@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تم الحجز — فسيلتي</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 30V15' stroke='%231f6f43' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M16 17C9 17 5 12 5 5c7 0 11 5 11 12zM16 14c0-6 4-10 11-10 0 6-4 10-11 10z' fill='%231f6f43'/%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=El+Messiri:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="section">
+    <div class="container narrow thanks">
+      <div class="tree-icon">🌱</div>
+      <p class="eyebrow" id="eyebrow">تم الحجز</p>
+      <h1 id="title">شكرًا لك!</h1>
+      <p class="lead" id="detail">جارٍ تحميل تفاصيل طلبك…</p>
+      <ol class="next-steps" id="next"></ol>
+      <a href="/" class="btn" id="back">العودة إلى فسيلتي</a>
+    </div>
+  </main>
+  <script>
+    const TEXT = {
+      ar: {
+        title: "تم الحجز — فسيلتي", eyebrow: "تم الحجز", h1: "شكرًا لك!", back: "العودة إلى فسيلتي",
+        generic: "استلمنا حجزك، وهنكلمك قريب.",
+        steps: ["هنكلمك على واتساب خلال يومين نحدد ميعاد المعاينة.", "مهندس زراعي يراجع المكان ويأكد نوع الشجرة.", "نزرع الشجرة ونبعتلك أول صورة."],
+        order: (items, total) => `${items} — المدفوع: ${total}`,
+        tag: (n) => ` — اسم البطاقة: «${n}»`,
+        care: (x) => `. ثم ${x} شهريًا للرعاية، وتقدر تلغي في أي وقت.`,
+        noCare: ". دفعة واحدة.",
+        where: (place) => ` مكان الزراعة: ${place}.`,
+        sep: "، ",
+        pending: " ما زال الدفع قيد المعالجة.",
+      },
+      en: {
+        title: "Booked — Fasilty", eyebrow: "Booking confirmed", h1: "Thank you!", back: "Back to Fasilty",
+        generic: "We've received your booking and will be in touch soon.",
+        steps: ["We'll contact you on WhatsApp within two days to schedule the site visit.", "An agricultural engineer checks the spot and confirms the species.", "We plant your tree and send you the first photo."],
+        order: (items, total) => `${items}. Paid: ${total}`,
+        tag: (n) => `, tag name "${n}"`,
+        care: (x) => `. Then ${x} a month for care. Cancel any time.`,
+        noCare: ". Paid once.",
+        where: (place) => ` Planting at: ${place}.`,
+        sep: ", ",
+        pending: " Your payment is still processing.",
+      },
+    };
+    let lang = "ar";
+    try { if (localStorage.getItem("fasilty-lang") === "en") lang = "en"; } catch {}
+    const T = TEXT[lang];
+    const locale = lang === "ar" ? "ar-EG" : "en-EG";
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.title = T.title;
+    for (const [id, key] of [["eyebrow", "eyebrow"], ["title", "h1"], ["back", "back"]]) {
+      document.getElementById(id).textContent = T[key];
+    }
+    document.getElementById("next").innerHTML = T.steps.map((s) => `<li>${s}</li>`).join("");
+
+    (async () => {
+      const detail = document.getElementById("detail");
+      const id = new URLSearchParams(location.search).get("session_id");
+      if (!id) { detail.textContent = T.generic; return; }
+      try {
+        const r = await fetch("/api/session/" + encodeURIComponent(id));
+        if (!r.ok) throw new Error();
+        const s = await r.json();
+        const money = (v) => new Intl.NumberFormat(locale, { style: "currency", currency: s.currency.toUpperCase(), maximumFractionDigits: 0 }).format(v / 100);
+        const list = s.items.map((i) => `${i.qty.toLocaleString(locale)} × ${i.tree[lang]} (${i.location[lang]})`).join(T.sep);
+        let text = T.order(list, money(s.total));
+        if (s.tag) text += T.tag(s.tag);
+        text += s.monthly ? T.care(money(s.monthly)) : T.noCare;
+        if (s.where) text += T.where(`${s.where.area[lang]}${T.sep}${s.where.address}`);
+        if (!s.paid) text += T.pending;
+        detail.textContent = text;
+      } catch {
+        detail.textContent = T.generic;
+      }
+    })();
+  </script>
+</body>
+</html>

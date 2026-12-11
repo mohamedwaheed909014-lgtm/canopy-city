@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">فسيلتي — شجرة قدام بيتك، وإحنا نرعاها</title>
+  <meta name="description" content="فسيلتي تزرع الشجرة المناسبة أمام بيتك في أي مكان في القاهرة الكبرى، مع جنايني يزورها مرتين في الشهر وصورة بعد كل زيارة وضمان بقاء ١٢ شهرًا.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 30V15' stroke='%231f6f43' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M16 17C9 17 5 12 5 5c7 0 11 5 11 12zM16 14c0-6 4-10 11-10 0 6-4 10-11 10z' fill='%231f6f43'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=El+Messiri:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 30V15" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M16 17C9 17 5 12 5 5c7 0 11 5 11 12zM16 14c0-6 4-10 11-10 0 6-4 10-11 10z" fill="currentColor"/></svg>
+        <span data-i18n="brand">فسيلتي</span>
+      </a>
+      <div class="nav-end">
+        <button class="cart-btn" id="cartBtn" type="button" aria-haspopup="dialog" aria-controls="cart">
+          <span aria-hidden="true">🛒</span> <span data-i18n="cart.btn">السلة</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="lang-btn" id="langBtn" type="button" lang="en">English</button>
+        <button class="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+      <nav class="links">
+        <a href="#how" data-i18n="nav.how">كيف نعمل</a>
+        <a href="#plans" data-i18n="nav.plans">الأسعار</a>
+        <a href="#trees" data-i18n="nav.trees">الأشجار</a>
+        <a href="#map" data-i18n="nav.map">الأحياء</a>
+        <a href="#event" data-i18n="nav.event">تطوّع</a>
+        <a href="#business" data-i18n="nav.business">للكمبوندات والشركات</a>
+        <a href="#faq" data-i18n="nav.faq">أسئلة</a>
+        <a href="#trees" class="btn btn-small" data-i18n="nav.cta">احجز شجرتك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow" data-i18n="hero.eyebrow">شجرة قدام كل بيت في القاهرة الكبرى</p>
+          <h1 data-i18n-html="hero.title">شجرة قدام بيتك.<br><span>وإحنا نخليها تعيش.</span></h1>
+          <p class="lead" data-i18n="hero.lead">نختار معاك الشجرة المناسبة ونزرعها. لو جوه البيت، جنايني يزورها مرتين في الشهر باشتراك شهري بسيط، وتوصلك صورة بعد كل زيارة، مع ضمان إنها تعيش.</p>
+          <div class="hero-cta">
+            <a href="#trees" class="btn" data-i18n="hero.cta1">احجز شجرتك</a>
+            <a href="#event" class="btn btn-ghost" data-i18n="hero.cta2">تطوّع في يوم الزراعة</a>
+          </div>
+          <p class="hero-note" data-i18n="hero.note">الشجرة بسعر السوق من ٨٠ ج.م + خدمة ٢٠٠–٣٠٠ ج.م للطلب كله · رعاية البيت ٢٠٠–٣٠٠ ج.م في الشهر</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 320">
+            <circle cx="335" cy="55" r="22" fill="#f6d36b" opacity=".85"/>
+            <!-- villas -->
+            <g fill="var(--building)">
+              <rect x="22" y="112" width="150" height="128" rx="3"/>
+              <rect x="14" y="104" width="166" height="12" rx="2"/>
+              <rect x="210" y="90" width="170" height="150" rx="3"/>
+              <rect x="202" y="82" width="186" height="12" rx="2"/>
+            </g>
+            <g fill="var(--window)">
+              <rect x="40" y="132" width="34" height="30" rx="2"/><rect x="120" y="132" width="34" height="30" rx="2"/>
+              <rect x="80" y="186" width="34" height="54" rx="2" fill="#b99b72"/>
+              <rect x="230" y="110" width="40" height="34" rx="2"/><rect x="320" y="110" width="40" height="34" rx="2"/>
+              <rect x="230" y="170" width="40" height="34" rx="2"/><rect x="320" y="170" width="40" height="34" rx="2"/>
+              <rect x="278" y="186" width="34" height="54" rx="2" fill="#b99b72"/>
+            </g>
+            <!-- sidewalk and street -->
+            <rect x="0" y="240" width="400" height="16" fill="#cdbf9f"/>
+            <rect x="0" y="256" width="400" height="64" fill="var(--street)"/>
+            <rect x="0" y="286" width="400" height="4" fill="var(--paper)" opacity=".55"/>
+            <!-- grown tree -->
+            <g class="tree t1"><rect x="186" y="196" width="7" height="46" fill="var(--trunk)"/><circle cx="189" cy="180" r="34" fill="var(--leaf-2)"/></g>
+            <!-- young tree with guard -->
+            <g class="tree t2">
+              <rect x="96" y="214" width="4" height="28" fill="var(--trunk)"/>
+              <circle cx="98" cy="206" r="15" fill="var(--leaf)"/>
+              <g stroke="#7a5a3a" stroke-width="2"><line x1="86" y1="222" x2="86" y2="242"/><line x1="110" y1="222" x2="110" y2="242"/><line x1="86" y1="228" x2="110" y2="228"/></g>
+              <rect x="103" y="230" width="9" height="9" rx="1" fill="#fff" stroke="#1b2a21" stroke-width="1"/>
+            </g>
+            <g class="tree t3"><rect x="340" y="206" width="6" height="36" fill="var(--trunk)"/><circle cx="343" cy="194" r="24" fill="var(--leaf)"/></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMISES -->
+    <section class="impact">
+      <div class="container stats">
+        <div class="stat"><strong data-i18n="stats.v1">٢٠٠–٣٠٠ ج.م</strong><span data-i18n="stats.l1">في الشهر لرعاية أشجار بيتك كلها</span></div>
+        <div class="stat"><strong data-i18n="stats.v2">ضمان</strong><span data-i18n="stats.l2">بقاء الشجرة طول ما الاشتراك شغال</span></div>
+        <div class="stat"><strong data-i18n="stats.v3">٢ زيارة</strong><span data-i18n="stats.l3">من الجنايني كل شهر، بصورة على واتساب</span></div>
+        <div class="stat"><strong data-i18n="stats.v4">١٥٪ خصم</strong><span data-i18n="stats.l4">لما ٣ بيوت في نفس الشارع يشتركوا</span></div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section">
+      <div class="container">
+        <p class="eyebrow" data-i18n="how.eyebrow">كيف نعمل</p>
+        <h2 data-i18n="how.title">من الحجز لحد ما الشجرة تكبر</h2>
+        <ol class="steps">
+          <li><span class="num">١</span><h3 data-i18n="how.s1t">احجز واختر الشجرة</h3><p data-i18n="how.s1">قول لنا الشجرة هتبقى جوه البيت ولا برّه، واختار النوع أو سيب لنا الاختيار. مهندس زراعي يراجع المكان والتربة والمساحة.</p></li>
+          <li><span class="num">٢</span><h3 data-i18n="how.s2t">نزرعها قدام بيتك</h3><p data-i18n="how.s2">نزرع الشتلة مع حماية لها وبطاقة QR باسم الشجرة، ونتولى التنسيق مع الحي أو إدارة الكمبوند.</p></li>
+          <li><span class="num">٣</span><h3 data-i18n="how.s3t">نرجع نزورها كل شهر (جوه البيت)</h3><p data-i18n="how.s3">لأشجار البيت باشتراك شهري: جنايني تعرفه بالاسم يزورها مرتين في الشهر للري والتسميد والتقليم. أشجار الشارع زراعة فقط.</p></li>
+          <li><span class="num">٤</span><h3 data-i18n="how.s4t">صورة وضمان</h3><p data-i18n="how.s4">بعد كل زيارة توصلك صورة على واتساب. ولو شجرة البيت ماتت والاشتراك شغال، نزرع غيرها مجانًا.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PLANS + TREES + ORDER -->
+    <section id="plans" class="section alt">
+      <div class="container">
+        <p class="eyebrow" data-i18n="plans.eyebrow">الباقات والأسعار</p>
+        <h2 id="plansTitle" data-i18n="plans.title">الشجرة هتبقى فين؟</h2>
+        <p class="section-lead" data-i18n="plans.lead">اختار المكان، وبعدين ضيف الأشجار اللي عايزها للسلة. جوه البيت بتضيف اشتراك رعاية شهري تقدر تلغيه في أي وقت، وبرّه البيت زراعة فقط بدفعة واحدة. وتقدر تغيّر مكان أي شجرة من السلة.</p>
+        <div class="plan-grid" id="planGrid" role="radiogroup" aria-labelledby="plansTitle"></div>
+        <p class="service-note"><span aria-hidden="true">🧑‍🌾</span> <span data-i18n-html="plans.service">رسوم خدمة <strong>واحدة للطلب كله، مش لكل شجرة</strong>: ٢٠٠ ج.م لحد ٥ شجرات، ٢٥٠ ج.م لحد ١٠، و٣٠٠ ج.م لأكتر من كده. بتشمل الزيارة والعمالة والتربة والسماد وحماية الأشجار.</span></p>
+        <p class="bundle-note"><span aria-hidden="true">🏘️</span> <span data-i18n-html="plans.bundle">خصم الشارع: لو <strong>٣ بيوت أو أكتر</strong> في نفس الشارع اشتركوا، الزراعة عليكم بخصم <strong>١٥٪</strong>. <a href="#join">سجّلوا شارعكم</a> وهنبعتلكم كود الخصم.</span></p>
+
+        <div id="trees" class="trees-block">
+          <h2 id="treesTitle" data-i18n="trees.title">اختر شجرتك</h2>
+          <p class="section-lead" data-i18n="trees.lead">كلها أشجار تتحمل حر مصر وتحتاج مياه قليلة. السعر المكتوب هو سعر الشتلة الحقيقي في المشاتل المصرية، والخدمة بتتحسب مرة واحدة للطلب. الأشجار المكتوب عليها «تحتاج مساحة» نتأكد من مكانها في المعاينة.</p>
+          <div class="tree-filters" id="treeFilters" role="group" aria-label="Filter"></div>
+          <div class="tree-grid" id="treeGrid" role="radiogroup" aria-labelledby="treesTitle">
+            <noscript><p>فعّل JavaScript لعرض الأشجار.</p></noscript>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COMPARE -->
+    <section class="section">
+      <div class="container narrow">
+        <p class="eyebrow" data-i18n="cmp.eyebrow">ليه فسيلتي؟</p>
+        <h2 data-i18n="cmp.title">الشتلة لوحدها مش كفاية</h2>
+        <p class="section-lead" data-i18n="cmp.lead">أغلب الشتلات اللي بتتزرع قدام البيوت بتموت في أول صيف، لأن محدش بيتابعها.</p>
+        <div class="table-wrap">
+          <table class="compare">
+            <thead><tr><th></th><th data-i18n="cmp.diy">تشتري شتلة لوحدك</th><th class="us" data-i18n="cmp.us">فسيلتي</th></tr></thead>
+            <tbody>
+              <tr><th data-i18n="cmp.r1">السعر</th><td data-i18n="cmp.r1a">٤٠٠ ج.م أو أكتر للشتلة وحدها</td><td class="us" data-i18n="cmp.r1b">الشتلة بسعر السوق من ٨٠ ج.م + خدمة واحدة ٢٠٠–٣٠٠ ج.م للطلب، شاملة الزراعة والحماية</td></tr>
+              <tr><th data-i18n="cmp.r2">اختيار النوع</th><td data-i18n="cmp.r2a">تخمين</td><td class="us" data-i18n="cmp.r2b">مهندس زراعي يختار حسب المكان</td></tr>
+              <tr><th data-i18n="cmp.r3">الرعاية</th><td data-i18n="cmp.r3a">عليك أنت</td><td class="us" data-i18n="cmp.r3b">جنايني مرتين في الشهر بـ٢٠٠–٣٠٠ ج.م شهريًا للبيت كله</td></tr>
+              <tr><th data-i18n="cmp.r4">لو ماتت</th><td data-i18n="cmp.r4a">خسارة</td><td class="us" data-i18n="cmp.r4b">نزرع غيرها مجانًا طول ما الاشتراك شغال</td></tr>
+              <tr><th data-i18n="cmp.r5">المتابعة</th><td>—</td><td class="us" data-i18n="cmp.r5b">صورة بعد كل زيارة</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <section id="map" class="section alt">
+      <div class="container map-grid">
+        <div>
+          <p class="eyebrow" data-i18n="map.eyebrow">أين نزرع</p>
+          <h2 data-i18n="map.title">بنزرع في كل القاهرة الكبرى</h2>
+          <p data-i18n="map.lead">صور حقيقية من القمر الصناعي. اختر حيًّا لتقترب منه، ولاحظ إن الشوارع واسعة لكن الظل قليل.</p>
+          <div class="seg region-tabs" id="regionTabs" role="group" aria-label="Regions"></div>
+          <div class="hood-chips" id="hoodChips" role="group" aria-label="Districts"></div>
+          <div class="hood-card" id="hoodCard">
+            <h3 data-i18n="map.pick">اختر حيًّا</h3>
+            <p data-i18n="map.pickHint">اضغط على اسم حي لتقترب منه على الخريطة. اضغط مرة أخرى لترى القاهرة الكبرى كلها.</p>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <div class="map-toolbar">
+            <div class="seg" role="group">
+              <button type="button" data-maptype="k" data-i18n="map.satellite">قمر صناعي</button>
+              <button type="button" data-maptype="m" data-i18n="map.street">خريطة</button>
+            </div>
+            <a id="gmapLink" href="https://www.google.com/maps/@30.0278,31.4757,13z" target="_blank" rel="noopener" data-i18n="map.open">افتح في خرائط Google ↗</a>
+          </div>
+          <iframe id="gmap" class="gmap" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Greater Cairo"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEXT VOLUNTEER PLANTING DAY -->
+    <section id="event" class="section event-section">
+      <div class="container">
+        <p class="eyebrow" data-i18n="ev.eyebrow">للمتطوعين</p>
+        <h2 data-i18n="ev.title">يوم الزراعة الجاي</h2>
+        <p class="section-lead" data-i18n="ev.lead">انزل معانا وازرع مع جيرانك. التطوع مجاني ومفتوح للكل، والأطفال أهلًا بيهم مع أهاليهم.</p>
+        <div class="event-grid">
+          <div class="event-card" id="eventCard" aria-live="polite">
+            <p class="event-loading" data-i18n="ev.loading">جارٍ تحميل الموعد…</p>
+          </div>
+          <form class="vol-form event-form" id="eventForm" novalidate>
+            <h3 data-i18n="ev.formTitle">سجّل كمتطوع</h3>
+            <label class="field"><span data-i18n="ev.name">الاسم</span><input name="name" required autocomplete="name" maxlength="80"></label>
+            <label class="field"><span data-i18n="ev.phone">رقم الموبايل (واتساب)</span><input name="phone" type="tel" inputmode="tel" dir="ltr" required placeholder="01xxxxxxxxx" autocomplete="tel"></label>
+            <label class="field"><span data-i18n="ev.people">هتيجي كام فرد؟</span>
+              <select name="people">
+                <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option>
+              </select>
+            </label>
+            <button class="btn" type="submit" id="eventBtn" data-i18n="ev.submit">سجّلني متطوع</button>
+            <p class="form-msg" id="eventMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUSINESS -->
+    <section id="business" class="section dark">
+      <div class="container">
+        <p class="eyebrow" data-i18n="biz.eyebrow">للكمبوندات والشركات</p>
+        <h2 data-i18n="biz.title">شجّر كمبوندك أو شارع شركتك</h2>
+        <p class="section-lead" data-i18n="biz.lead">نفس الخدمة على نطاق أكبر، مع بيانات بقاء كل شجرة جاهزة لتقاريركم.</p>
+        <div class="plans">
+          <div class="plan">
+            <h3 data-i18n="biz.p1">المطورون والكمبوندات</h3>
+            <ul data-i18n-html="biz.p1list"><li>زراعة ورعاية لكل الشوارع</li><li>جنايني ثابت لكل منطقة</li><li>تقارير بقاء شهرية للإدارة والسكان</li></ul>
+          </div>
+          <div class="plan featured">
+            <h3 data-i18n="biz.p2">الشركات (ESG)</h3>
+            <ul data-i18n-html="biz.p2list"><li>رعاية أشجار الشوارع باسم شركتكم</li><li>بيانات بقاء وكربون لتقارير الاستدامة</li><li>أيام زراعة لفريق العمل</li></ul>
+          </div>
+          <div class="plan">
+            <h3 data-i18n="biz.p3">الأحياء وبرامج التشجير</h3>
+            <ul data-i18n-html="biz.p3list"><li>متابعة بقاء الأشجار في برامجكم</li><li>صورة وسجل لكل شجرة</li><li>بيانات تساعد في التخطيط</li></ul>
+          </div>
+        </div>
+        <a href="#join" class="btn btn-light" data-i18n="biz.cta">تواصل معنا</a>
+      </div>
+    </section>
+
+    <!-- JOIN -->
+    <section id="join" class="section">
+      <div class="container vol-grid">
+        <div>
+          <p class="eyebrow" data-i18n="vol.eyebrow">ابدأ من شارعك</p>
+          <h2 data-i18n="vol.title">احجز معاينة مجانية أو نظّم شارعك</h2>
+          <p data-i18n="vol.lead">سيب بياناتك وهنكلمك على واتساب. لو جمعت ٣ بيوت أو أكتر من شارعك، الزراعة عليكم بخصم ١٥٪.</p>
+          <p class="champion" data-i18n="vol.champion">🎓 طالب في الجامعة؟ كن «سفير الشارع» في حيّك، وعرّف جيرانك بفسيلتي، واكسب مكافأة عن كل بيت يشترك.</p>
+        </div>
+        <form class="vol-form" id="volForm" novalidate>
+          <label class="field"><span data-i18n="vol.name">الاسم</span><input name="name" required autocomplete="name"></label>
+          <label class="field"><span data-i18n="vol.phone">رقم الموبايل (واتساب)</span><input name="phone" type="tel" inputmode="tel" dir="ltr" required placeholder="01xxxxxxxxx" autocomplete="tel"></label>
+          <label class="field"><span data-i18n="vol.email">البريد الإلكتروني (اختياري)</span><input name="email" type="email" dir="ltr" autocomplete="email"></label>
+          <label class="field"><span data-i18n="vol.hood">الحي</span>
+            <select name="hood" id="hoodSelect"></select>
+          </label>
+          <label class="field"><span data-i18n="vol.street">اسم الشارع أو الكمبوند (اختياري)</span><input name="street" maxlength="80"></label>
+          <label class="field"><span data-i18n="vol.role">عايز...</span>
+            <select name="role">
+              <option value="visit" data-i18n="vol.r1">أحجز معاينة مجانية</option>
+              <option value="street" data-i18n="vol.r2">أنظّم شارعي (خصم ١٥٪)</option>
+              <option value="champion" data-i18n="vol.r3">أبقى سفير الشارع (طلاب)</option>
+              <option value="business" data-i18n="vol.r4">شراكة لكمبوند أو شركة</option>
+            </select>
+          </label>
+          <button class="btn" type="submit" data-i18n="vol.submit">سجّلني</button>
+          <p class="form-msg" id="volMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section alt">
+      <div class="container narrow">
+        <p class="eyebrow" data-i18n="faq.eyebrow">أسئلة شائعة</p>
+        <h2 data-i18n="faq.title">أسئلة بتتسأل كتير</h2>
+        <details><summary data-i18n="faq.q1">مين بيملك الشجرة اللي قدام بيتي؟</summary><p data-i18n="faq.a1">الرصيف ملك الحي أو إدارة الكمبوند، والشجرة جزء من الشارع. نحن نتولى التنسيق والتصاريح قبل الزراعة.</p></details>
+        <details><summary data-i18n="faq.q2">ماذا لو ماتت الشجرة؟</summary><p data-i18n="faq.a2">شجرة داخل البيت عليها ضمان طول ما اشتراك الرعاية شغال: لو ماتت نزرع غيرها مجانًا. شجرة خارج البيت زراعة فقط من غير رعاية أو ضمان، لأن رعايتها في يد الحي والسكان.</p></details>
+        <details><summary data-i18n="faq.q3">ماذا يفعل الجنايني في الزيارة؟</summary><p data-i18n="faq.a3">يروي ويسمّد ويقلّم ويتأكد من حماية الشجرة، ثم يرسل لك صورة. وقبل الصيف نعمل زيارة فحص إضافية.</p></details>
+        <details><summary data-i18n="faq.q4">هل أقدر ألغي الاشتراك الشهري؟</summary><p data-i18n="faq.a4">أيوه، في أي وقت. ابعتلنا على واتساب ومش هيتخصم منك الشهر اللي بعده. الاشتراك للبيت كله، مش لكل شجرة: ٢٠٠ ج.م في الشهر لحد ٥ شجرات، ٢٥٠ لحد ١٠، و٣٠٠ لأكتر.</p></details>
+        <details><summary data-i18n="faq.q9">الأسعار بتتحسب إزاي؟</summary><p data-i18n="faq.a9">كل شجرة بسعرها الحقيقي في السوق، من قوائم أسعار المشاتل المصرية (نوفمبر ٢٠٢٦): من ٨٠ ج.م للكازورينا لحد ٢٬٠٠٠ ج.م لفسيلة نخلة البرحي. وبعدين في رسوم خدمة واحدة للطلب كله، مش لكل شجرة: ٢٠٠ لـ ٣٠٠ ج.م حسب عدد الأشجار.</p></details>
+        <details><summary data-i18n="faq.q8">إزاي أتطوع في يوم الزراعة؟</summary><p data-i18n="faq.a8">سجّل في قسم «يوم الزراعة الجاي» باسمك ورقم الموبايل وعدد الأفراد. التطوع مجاني، وهنبعتلك مكان التجمع على واتساب قبلها بيومين.</p></details>
+        <details><summary data-i18n="faq.q5">كيف يعمل خصم الشارع؟</summary><p data-i18n="faq.a5">لو ٣ بيوت أو أكثر في نفس الشارع حجزوا، تحصلون على خصم ١٥٪ على الزراعة. سجّلوا شارعكم في النموذج وسنرسل لكم كود خصم تكتبونه في صفحة الدفع.</p></details>
+        <details><summary data-i18n="faq.q6">ما طرق الدفع؟</summary><p data-i18n="faq.a6">حاليًا البطاقات البنكية (فيزا وماستركارد). فوري وإنستاباي قريبًا.</p></details>
+        <details><summary data-i18n="faq.q7">لماذا هذه الأشجار تحديدًا؟</summary><p data-i18n="faq.a7">مصر تعاني من شح المياه، لذلك نختار أنواعًا محلية أو متأقلمة تتحمل الحرارة والجفاف وتعطي ظلًا جيدًا، بدل الأنواع التي تستهلك مياهًا كثيرة.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="logo" data-i18n="brand">فسيلتي</a>
+        <p data-i18n="footer.tag">شجرة قدام كل بيت.</p>
+      </div>
+      <nav>
+        <a href="#how" data-i18n="nav.how">كيف نعمل</a>
+        <a href="#plans" data-i18n="nav.plans">الأسعار</a>
+        <a href="#business" data-i18n="nav.business">للكمبوندات والشركات</a>
+        <a href="#join" data-i18n="footer.join">احجز معاينة</a>
+      </nav>
+      <p class="copy">© <span id="year"></span> <span data-i18n="brand">فسيلتي</span> · <span data-i18n="footer.photos">صور الأشجار من ويكيميديا كومنز (المصوّر والترخيص على كل صورة)</span></p>
+    </div>
+  </footer>
+
+  <!-- CART -->
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+  <aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="cart-head">
+      <h2 id="cartTitle" data-i18n="cart.title">سلة الأشجار</h2>
+      <button type="button" class="cart-close" id="cartClose" aria-label="Close">✕</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty" id="cartEmpty" data-i18n="cart.empty">السلة فاضية. اختار أشجار من القائمة واضغط «أضف للسلة».</p>
+      <ul class="cart-items" id="cartItems"></ul>
+      <fieldset class="cart-where" id="cartWhere">
+        <legend data-i18n="cart.whereTitle">📍 مكان الزراعة</legend>
+        <label class="field">
+          <span data-i18n="cart.area">المنطقة</span>
+          <select id="orderArea" required></select>
+        </label>
+        <label class="field">
+          <span data-i18n="cart.address">العنوان بالتفصيل</span>
+          <textarea id="orderAddress" rows="2" maxlength="200" required data-i18n-placeholder="cart.addressPh" placeholder="الشارع، رقم العمارة أو الفيلا، علامة مميزة"></textarea>
+        </label>
+        <div class="pin-row">
+          <button type="button" class="btn btn-ghost btn-small" id="pinBtn" data-i18n="cart.pin">حدد موقعي على الخريطة</button>
+          <span class="pin-status" id="pinStatus" role="status"></span>
+        </div>
+        <small class="pin-hint" data-i18n="cart.pinHint">اختياري: لو انت في المكان دلوقتي، الموقع بيساعد الجنايني يوصل بالظبط.</small>
+      </fieldset>
+    </div>
+    <div class="cart-foot" id="cartFoot">
+      <dl class="cart-sum" id="cartSum"></dl>
+      <label class="field">
+        <span data-i18n="form.dedication">اسم على بطاقة الشجرة (اختياري)</span>
+        <input type="text" id="dedication" maxlength="60" data-i18n-placeholder="form.dedicationPh" placeholder="شجرة جدّو أحمد">
+      </label>
+      <button class="btn cart-pay" type="button" id="checkoutBtn" data-i18n="form.pay">احجز وادفع</button>
+      <small class="cart-secure" data-i18n="form.secure">دفع آمن عبر Stripe · كود خصم الشارع يُكتب في صفحة الدفع</small>
+      <p class="form-msg" id="sponsorMsg" role="status"></p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="i18n.js"></script>
+  <script src="areas.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "rehab-2026-12-11",
+    "start": "2026-12-11T08:00:00+02:00",
+    "end": "2026-12-11T11:00:00+02:00",
+    "capacity": 40,
+    "trees": 60,
+    "title": { "ar": "يوم زراعة الرحاب", "en": "Al Rehab Planting Day" },
+    "place": { "ar": "الرحاب، القاهرة الجديدة", "en": "Al Rehab, New Cairo" },
+    "meeting": { "ar": "هنبعتلك مكان التجمع بالظبط على واتساب قبلها بيومين", "en": "We'll send the exact meeting point on WhatsApp two days before" },
+    "lat": 30.0646,
+    "lng": 31.4947,
+    "bring": {
+      "ar": ["قبعة ومياه", "لبس مريح ينفع يتوسخ", "حماسك (العدة والجوانتيات علينا)"],
+      "en": ["A hat and water", "Comfortable clothes you don't mind getting dirty", "Your energy (we bring the tools and gloves)"]
+    }
+  }
+]

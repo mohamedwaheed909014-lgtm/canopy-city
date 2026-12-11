@@ -1,0 +1,109 @@
+{
+  "currency": "egp",
+  "street_bundle": {
+    "min_homes": 3,
+    "discount_pct": 15
+  },
+  "plans": [
+    {
+      "id": "home",
+      "featured": true,
+      "care": true,
+      "name": {
+        "ar": "داخل البيت",
+        "en": "Inside your home"
+      },
+      "tagline": {
+        "ar": "في الحديقة أو السطح أو المدخل، مع رعاية شهرية",
+        "en": "In your garden, on the rooftop or by the entrance, with monthly care"
+      },
+      "features": {
+        "ar": [
+          "استشارة لاختيار النوع المناسب",
+          "الشتلة والزراعة وحماية للشجرة",
+          "زيارتا جنايني كل شهر",
+          "صورة بعد كل زيارة على واتساب",
+          "ضمان بقاء طول ما الاشتراك شغال",
+          "تلغي الاشتراك في أي وقت"
+        ],
+        "en": [
+          "Species advice",
+          "Sapling, planting and tree guard",
+          "2 gardener visits a month",
+          "A photo on WhatsApp after every visit",
+          "Survival guarantee while you're subscribed",
+          "Cancel the subscription any time"
+        ]
+      },
+      "excluded": {
+        "ar": [],
+        "en": []
+      }
+    },
+    {
+      "id": "outside",
+      "care": false,
+      "name": {
+        "ar": "خارج البيت",
+        "en": "Outside your home"
+      },
+      "tagline": {
+        "ar": "على الرصيف أو في الشارع، زراعة فقط",
+        "en": "On the sidewalk or the street, planting only"
+      },
+      "features": {
+        "ar": [
+          "استشارة لاختيار النوع المناسب",
+          "الشتلة والزراعة وحماية للشجرة",
+          "بطاقة QR باسم الشجرة",
+          "التنسيق مع الحي أو إدارة الكمبوند",
+          "دفعة واحدة"
+        ],
+        "en": [
+          "Species advice",
+          "Sapling, planting and tree guard",
+          "A QR tag with the tree's name",
+          "Coordination with the district or compound",
+          "One payment"
+        ]
+      },
+      "excluded": {
+        "ar": [
+          "زيارات الرعاية غير مشمولة"
+        ],
+        "en": [
+          "Care visits are not included"
+        ]
+      }
+    }
+  ],
+  "service_fee": [
+    {
+      "max_trees": 5,
+      "egp": 200
+    },
+    {
+      "max_trees": 10,
+      "egp": 250
+    },
+    {
+      "max_trees": null,
+      "egp": 300
+    }
+  ],
+  "max_trees_per_order": 30,
+  "care_fee": [
+    {
+      "max_trees": 5,
+      "egp": 200
+    },
+    {
+      "max_trees": 10,
+      "egp": 250
+    },
+    {
+      "max_trees": null,
+      "egp": 300
+    }
+  ]
+}

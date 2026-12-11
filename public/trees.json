@@ -1,0 +1,738 @@
+[
+  {
+    "id": "neem",
+    "co2_kg": 25,
+    "name": {
+      "ar": "النيم",
+      "en": "Neem"
+    },
+    "sci": "Azadirachta indica",
+    "desc": {
+      "ar": "من أكثر الأشجار تحمّلًا للحر والجفاف والتربة الفقيرة، وتبقى خضراء طوال العام. تنمو بسرعة، وأوراقها طاردة طبيعية للحشرات.",
+      "en": "One of the toughest trees for heat, drought and poor soil, and green all year round. It grows fast, and its leaves are a natural insect repellent."
+    },
+    "best": {
+      "ar": "الشوارع وأفنية المدارس",
+      "en": "Streets and schoolyards"
+    },
+    "height": {
+      "ar": "١٠–١٥ م",
+      "en": "10–15 m"
+    },
+    "water": "low",
+    "shade": "dense",
+    "growth": "fast",
+    "image": "images/trees/neem.jpg",
+    "credit": {
+      "artist": "Uncle Bash007",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Neem_Tree_(Azadirachta_Indica).jpg"
+    },
+    "tags": [],
+    "fit": "home",
+    "sapling_egp": 540,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=174",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "moringa",
+    "co2_kg": 12,
+    "name": {
+      "ar": "المورينجا",
+      "en": "Moringa"
+    },
+    "sci": "Moringa oleifera",
+    "desc": {
+      "ar": "أسرع شجرة نموًا في قائمتنا، وقد تطول عدة أمتار في سنتها الأولى. أوراقها غنية بالفيتامينات والبروتين، ونوع قريب منها (اليُسر) ينمو بريًا في صحراء مصر الشرقية وسيناء.",
+      "en": "The fastest grower on our list: it can shoot up several metres in its first year. Its leaves are packed with vitamins and protein, and a close cousin (Moringa peregrina) grows wild in Egypt's Eastern Desert and Sinai."
+    },
+    "best": {
+      "ar": "المدارس والحدائق المجتمعية",
+      "en": "Schools and community gardens"
+    },
+    "height": {
+      "ar": "٥–١٠ م",
+      "en": "5–10 m"
+    },
+    "water": "low",
+    "shade": "light",
+    "growth": "veryfast",
+    "image": "images/trees/moringa.jpg",
+    "credit": {
+      "artist": "Crops for the Future",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Drumstick_tree_(Moringa_oleifera).jpg"
+    },
+    "tags": [],
+    "fit": "home",
+    "sapling_egp": 210,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=209",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "olive",
+    "co2_kg": 15,
+    "name": {
+      "ar": "الزيتون",
+      "en": "Olive"
+    },
+    "sci": "Olea europaea",
+    "desc": {
+      "ar": "شجرة معمّرة قد تعيش مئات السنين، وتنتشر زراعتها في سيناء والساحل الشمالي والواحات. تتحمل الجفاف جيدًا وتعطي ثمارًا وزيتًا، وأوراقها الفضية تضفي هدوءًا على الشارع.",
+      "en": "A tree that can live for centuries, grown widely in Sinai, the North Coast and the oases. It handles drought well, gives fruit and oil, and its silvery leaves calm a busy street."
+    },
+    "best": {
+      "ar": "الحدائق وأفنية المدارس والبيوت",
+      "en": "Parks, schoolyards and home gardens"
+    },
+    "height": {
+      "ar": "٥–٨ م",
+      "en": "5–8 m"
+    },
+    "water": "low",
+    "shade": "medium",
+    "growth": "slow",
+    "tags": [
+      "fruit"
+    ],
+    "image": "images/trees/olive.jpg",
+    "credit": {
+      "artist": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Olea_europaea_-_Zeytin.JPG"
+    },
+    "fit": "home",
+    "sapling_egp": 205,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=192",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "carob",
+    "co2_kg": 20,
+    "name": {
+      "ar": "الخرّوب",
+      "en": "Carob"
+    },
+    "sci": "Ceratonia siliqua",
+    "desc": {
+      "ar": "شجرة متوسطية دائمة الخضرة تتحمل الجفاف، تاجها كثيف ومستدير. ومن ثمارها يُصنع مشروب الخرّوب الذي يحبه المصريون في رمضان.",
+      "en": "An evergreen Mediterranean tree that handles drought, with a dense, rounded crown. Its pods make kharroub, the drink Egyptians love during Ramadan."
+    },
+    "best": {
+      "ar": "الشوارع والحدائق",
+      "en": "Streets and parks"
+    },
+    "height": {
+      "ar": "٨–١٢ م",
+      "en": "8–12 m"
+    },
+    "water": "low",
+    "shade": "dense",
+    "growth": "slow",
+    "tags": [
+      "fruit"
+    ],
+    "image": "images/trees/carob.jpg",
+    "credit": {
+      "artist": "L. Mahin",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_outline_Morocco.jpg"
+    },
+    "fit": "home",
+    "sapling_egp": 500,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=137",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "poinciana",
+    "co2_kg": 20,
+    "name": {
+      "ar": "البونسيانا",
+      "en": "Royal Poinciana"
+    },
+    "sci": "Delonix regia",
+    "desc": {
+      "ar": "الشجرة الحمراء الشهيرة في شوارع القاهرة، تتزيّن بزهور حمراء نارية في أوائل الصيف. تاجها مظلّي واسع يعطي ظلًا جميلًا.",
+      "en": "The famous flame tree of Cairo streets, ablaze with fiery red flowers in early summer. Its wide, umbrella-shaped crown gives beautiful shade."
+    },
+    "best": {
+      "ar": "الشوارع الواسعة والكورنيش",
+      "en": "Wide streets and the Corniche"
+    },
+    "height": {
+      "ar": "٨–١٢ م",
+      "en": "8–12 m"
+    },
+    "water": "medium",
+    "shade": "dense",
+    "growth": "fast",
+    "tags": [
+      "flowers"
+    ],
+    "image": "images/trees/poinciana.jpg",
+    "credit": {
+      "artist": "Averette",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Poinciana.jpg"
+    },
+    "fit": "home",
+    "sapling_egp": 500,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=24",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "jacaranda",
+    "co2_kg": 18,
+    "name": {
+      "ar": "الجاكرندا",
+      "en": "Jacaranda"
+    },
+    "sci": "Jacaranda mimosifolia",
+    "desc": {
+      "ar": "تزهر بلون بنفسجي رائع في الربيع، وتنتشر في حدائق القاهرة وبعض شوارعها. أوراقها ريشية ناعمة تعطي ظلًا خفيفًا ولطيفًا.",
+      "en": "Bursts into stunning purple blooms in spring, and is found in Cairo gardens and along some of its streets. Its soft, feathery leaves cast gentle, dappled shade."
+    },
+    "best": {
+      "ar": "الحدائق وأفنية المدارس",
+      "en": "Parks and schoolyards"
+    },
+    "height": {
+      "ar": "٨–١٢ م",
+      "en": "8–12 m"
+    },
+    "water": "medium",
+    "shade": "light",
+    "growth": "medium",
+    "tags": [
+      "flowers"
+    ],
+    "image": "images/trees/jacaranda.jpg",
+    "credit": {
+      "artist": "NorbertNagel",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacaranda_(Jacaranda_mimosifolia)_-_Lisbon_-_Portugal.jpg"
+    },
+    "fit": "home",
+    "sapling_egp": 580,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=1130",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "cassia",
+    "co2_kg": 15,
+    "name": {
+      "ar": "الخيار شمبر",
+      "en": "Golden Shower"
+    },
+    "sci": "Cassia fistula",
+    "desc": {
+      "ar": "من أشهر أشجار الزينة في شوارع القاهرة وحدائقها، تتدلّى منها عناقيد ذهبية من الزهور في أوائل الصيف. تتحمل الحر والجفاف بعد أن تكبر.",
+      "en": "One of the best-loved ornamental trees on Cairo streets and in its gardens, hung with golden flower clusters in early summer. Once established it handles heat and drought."
+    },
+    "best": {
+      "ar": "الشوارع والحدائق",
+      "en": "Streets and parks"
+    },
+    "height": {
+      "ar": "٨–١٢ م",
+      "en": "8–12 m"
+    },
+    "water": "low",
+    "shade": "medium",
+    "growth": "medium",
+    "tags": [
+      "flowers"
+    ],
+    "image": "images/trees/cassia.jpg",
+    "credit": {
+      "artist": "Mokkie",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Shower_Tree_(Cassia_fistula)_2.jpg"
+    },
+    "fit": "home",
+    "sapling_egp": 560,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=1047",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "mango",
+    "co2_kg": 25,
+    "name": {
+      "ar": "المانجو",
+      "en": "Mango"
+    },
+    "sci": "Mangifera indica",
+    "desc": {
+      "ar": "ملكة فاكهة الصيف في مصر، ومن أشهر أصنافها العويس والزبدية. شجرة دائمة الخضرة تاجها كثيف، تحتاج ريًا منتظمًا لكنها تثمر لعشرات السنين.",
+      "en": "The queen of Egyptian summer fruit, with favorite varieties like Ewais and Zebdia. An evergreen with a dense crown that needs regular watering but bears fruit for decades."
+    },
+    "best": {
+      "ar": "أفنية المدارس والحدائق المجتمعية",
+      "en": "Schoolyards and community gardens"
+    },
+    "height": {
+      "ar": "١٠–١٥ م",
+      "en": "10–15 m"
+    },
+    "water": "medium",
+    "shade": "dense",
+    "growth": "medium",
+    "tags": [
+      "fruit"
+    ],
+    "image": "images/trees/mango.jpg",
+    "credit": {
+      "artist": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paitan_Sabah_Common-mango-Mangifera-indica-01.jpg"
+    },
+    "fit": "home",
+    "sapling_egp": 290,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=121",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "guava",
+    "co2_kg": 10,
+    "name": {
+      "ar": "الجوافة",
+      "en": "Guava"
+    },
+    "sci": "Psidium guajava",
+    "desc": {
+      "ar": "شجرة فاكهة صغيرة يحبها المصريون. سهلة الرعاية وتثمر خلال سنتين إلى ثلاث، وثمارها غنية بفيتامين سي.",
+      "en": "A small fruit tree Egyptians love. It is easy to care for, starts fruiting within two to three years, and its fruit is packed with vitamin C."
+    },
+    "best": {
+      "ar": "البيوت والمدارس",
+      "en": "Homes and schools"
+    },
+    "height": {
+      "ar": "٣–٦ م",
+      "en": "3–6 m"
+    },
+    "water": "medium",
+    "shade": "medium",
+    "growth": "fast",
+    "tags": [
+      "fruit"
+    ],
+    "image": "images/trees/guava.jpg",
+    "credit": {
+      "artist": "Afifa Afrin",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Psidium_guajava_(Chinese_guava)_tree_in_RDA,_Bogra_01.jpg"
+    },
+    "fit": "home",
+    "sapling_egp": 400,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=90",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "lemon",
+    "co2_kg": 8,
+    "name": {
+      "ar": "الليمون",
+      "en": "Lemon"
+    },
+    "sci": "Citrus limon",
+    "desc": {
+      "ar": "شجرة صغيرة دائمة الخضرة تثمر معظم أيام السنة، وزهورها عطرة. مثالية للمساحات الصغيرة، ويمكن زراعتها في أحواض كبيرة على أسطح المنازل.",
+      "en": "A small evergreen that fruits for much of the year, with fragrant blossoms. Ideal for small spaces, and it can grow in large tubs on rooftops."
+    },
+    "best": {
+      "ar": "أسطح المنازل والبيوت",
+      "en": "Rooftops and homes"
+    },
+    "height": {
+      "ar": "٣–٦ م",
+      "en": "3–6 m"
+    },
+    "water": "medium",
+    "shade": "light",
+    "growth": "medium",
+    "tags": [
+      "fruit"
+    ],
+    "image": "images/trees/lemon.jpg",
+    "credit": {
+      "artist": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Citrus_x_Limon_JPG1.jpg"
+    },
+    "fit": "home",
+    "sapling_egp": 275,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=147",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "pomegranate",
+    "co2_kg": 8,
+    "name": {
+      "ar": "الرمان",
+      "en": "Pomegranate"
+    },
+    "sci": "Punica granatum",
+    "desc": {
+      "ar": "عرفه المصريون القدماء وزرعوه في حدائقهم، وما زال يُزرع بكثرة في الصعيد. يتحمل الجفاف والملوحة، وتسبق ثمارَه زهورٌ حمراء جميلة.",
+      "en": "Known to the ancient Egyptians, who grew it in their gardens, and still widely grown in Upper Egypt. It tolerates drought and salt, and beautiful red flowers come before the fruit."
+    },
+    "best": {
+      "ar": "الحدائق والبيوت والمدارس",
+      "en": "Parks, homes and schools"
+    },
+    "height": {
+      "ar": "٣–٥ م",
+      "en": "3–5 m"
+    },
+    "water": "low",
+    "shade": "light",
+    "growth": "medium",
+    "tags": [
+      "fruit",
+      "flowers"
+    ],
+    "image": "images/trees/pomegranate.jpg",
+    "credit": {
+      "artist": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Granado_(Punica_granatum),_Mahdia,_T%C3%BAnez,_2016-09-03,_DD_02.jpg"
+    },
+    "fit": "home",
+    "sapling_egp": 670,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=193",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "sycamore",
+    "co2_kg": 30,
+    "name": {
+      "ar": "الجمّيز",
+      "en": "Sycamore Fig"
+    },
+    "sci": "Ficus sycomorus",
+    "desc": {
+      "ar": "شجرة مصرية أصيلة زُرعت على ضفاف النيل منذ آلاف السنين، وكان المصريون القدماء يقدّسونها. تاجها عريض وكثيف يعطي ظلًا واسعًا، وثمارها غذاء للطيور.",
+      "en": "A true native, grown on the banks of the Nile for thousands of years and sacred to the ancient Egyptians. Its wide, dense crown casts deep shade, and its figs feed city birds."
+    },
+    "best": {
+      "ar": "الحدائق والشوارع الواسعة",
+      "en": "Parks and wide avenues"
+    },
+    "height": {
+      "ar": "١٥–٢٠ م",
+      "en": "15–20 m"
+    },
+    "water": "medium",
+    "shade": "dense",
+    "growth": "medium",
+    "image": "images/trees/sycamore.jpg",
+    "credit": {
+      "artist": "Karen Wiebe",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus,_Aswan_BT.jpg"
+    },
+    "tags": [
+      "native",
+      "fruit"
+    ],
+    "fit": "space",
+    "sapling_egp": 300,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=170",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "sidr",
+    "co2_kg": 15,
+    "name": {
+      "ar": "السدر (النبق)",
+      "en": "Sidr (Christ's Thorn)"
+    },
+    "sci": "Ziziphus spina-christi",
+    "desc": {
+      "ar": "شجرة محلية جذورها عميقة تتحمل العطش والملوحة وتعيش عشرات السنين، وثمارها «النبق» يحبها الأطفال. أغصانها شوكية، لذلك نزرعها في الجزر الوسطى والحدائق.",
+      "en": "A native with deep roots that survives drought and salty soil for decades, and kids love its nabq fruit. Its branches are thorny, so we plant it on medians and in parks."
+    },
+    "best": {
+      "ar": "الجزر الوسطى والحدائق",
+      "en": "Road medians and parks"
+    },
+    "height": {
+      "ar": "٥–١٠ م",
+      "en": "5–10 m"
+    },
+    "water": "verylow",
+    "shade": "medium",
+    "growth": "medium",
+    "image": "images/trees/sidr.jpg",
+    "credit": {
+      "artist": "Avi1111 dr. avishai teicher",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ziziphus_spina-christi_trees_in_Ein_Ganim,_petah_Tikva.jpg"
+    },
+    "tags": [
+      "native",
+      "fruit"
+    ],
+    "fit": "space",
+    "sapling_egp": 455,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=185",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "acacia",
+    "co2_kg": 18,
+    "name": {
+      "ar": "السنط",
+      "en": "Nile Acacia (Sant)"
+    },
+    "sci": "Vachellia nilotica",
+    "desc": {
+      "ar": "شجرة نيلية أصيلة استخدم المصريون القدماء خشبها في صناعة المراكب. تثبّت النيتروجين فتحسّن التربة حولها، وتكاد لا تحتاج إلى ري بعد أن تكبر.",
+      "en": "A Nile native whose timber the ancient Egyptians used to build boats. It fixes nitrogen, enriching the soil around it, and barely needs watering once established."
+    },
+    "best": {
+      "ar": "حواف الطرق والمدن الجديدة",
+      "en": "Roadsides and new cities"
+    },
+    "height": {
+      "ar": "٥–١٥ م",
+      "en": "5–15 m"
+    },
+    "water": "verylow",
+    "shade": "light",
+    "growth": "medium",
+    "image": "images/trees/acacia.jpg",
+    "credit": {
+      "artist": "Harvinder Chandigarh",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vachellia_nilotica.jpg"
+    },
+    "tags": [
+      "native"
+    ],
+    "fit": "space",
+    "sapling_egp": 145,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=27",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "palm",
+    "co2_kg": 10,
+    "name": {
+      "ar": "نخلة البلح",
+      "en": "Date Palm"
+    },
+    "sci": "Phoenix dactylifera",
+    "desc": {
+      "ar": "رمز مصري أصيل، ومصر من أكبر منتجي البلح في العالم. تتحمل الحر الشديد وتثمر لعشرات السنين، وتزيّن الميادين والكورنيش. ظلها خفيف لكنه دائم.",
+      "en": "An Egyptian icon, and Egypt is among the world's largest date producers. It handles extreme heat, bears fruit for decades and graces squares and the Corniche. Its shade is light but lasting."
+    },
+    "best": {
+      "ar": "الميادين ومداخل الأحياء والكورنيش",
+      "en": "Squares, district gateways and the Corniche"
+    },
+    "height": {
+      "ar": "١٥–٢٠ م",
+      "en": "15–20 m"
+    },
+    "water": "medium",
+    "shade": "light",
+    "growth": "slow",
+    "image": "images/trees/palm.jpg",
+    "credit": {
+      "artist": "B. Simpson (Cairocamels)",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dahab_Egypt_Phoenix_dactylifera.JPG"
+    },
+    "tags": [
+      "native",
+      "fruit"
+    ],
+    "fit": "space",
+    "sapling_egp": 2000,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=1029",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "doum",
+    "co2_kg": 10,
+    "name": {
+      "ar": "نخلة الدوم",
+      "en": "Doum Palm"
+    },
+    "sci": "Hyphaene thebaica",
+    "desc": {
+      "ar": "نخلة مصرية أصيلة من الصعيد والنوبة، وجذعها يتفرّع على عكس معظم النخيل. وُجدت ثمارها في مقابر الفراعنة، وتتحمل الحر والجفاف الشديدين.",
+      "en": "A native palm of Upper Egypt and Nubia whose trunk branches, unlike most palms. Its fruit has been found in pharaonic tombs, and it shrugs off extreme heat and drought."
+    },
+    "best": {
+      "ar": "الميادين والحدائق العامة",
+      "en": "Squares and public parks"
+    },
+    "height": {
+      "ar": "١٠–١٥ م",
+      "en": "10–15 m"
+    },
+    "water": "low",
+    "shade": "medium",
+    "growth": "slow",
+    "tags": [
+      "native",
+      "fruit"
+    ],
+    "image": "images/trees/doum.jpg",
+    "credit": {
+      "artist": "Hatem Moushir",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyphaene_thebaica_hatem_moushir.JPG"
+    },
+    "fit": "space",
+    "sapling_egp": 800,
+    "price_source": {
+      "estimate": true
+    }
+  },
+  {
+    "id": "tamarix",
+    "co2_kg": 14,
+    "name": {
+      "ar": "الأثل",
+      "en": "Athel Tamarisk"
+    },
+    "sci": "Tamarix aphylla",
+    "desc": {
+      "ar": "من أقوى الأشجار في تحمّل الملوحة والرياح والجفاف، لذلك تُزرع مصدّاتٍ للرياح حول المدن والطرق الصحراوية. سريعة النمو وتثبّت الرمال.",
+      "en": "One of the toughest trees against salt, wind and drought, which is why it is planted as a windbreak around desert cities and roads. It grows fast and holds sand in place."
+    },
+    "best": {
+      "ar": "مصدّات الرياح وأطراف المدن الجديدة",
+      "en": "Windbreaks and the edges of new cities"
+    },
+    "height": {
+      "ar": "٨–١٢ م",
+      "en": "8–12 m"
+    },
+    "water": "verylow",
+    "shade": "medium",
+    "growth": "fast",
+    "tags": [
+      "native"
+    ],
+    "image": "images/trees/tamarix.jpg",
+    "credit": {
+      "artist": "Florence Devouard (Anthere)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tamaris.jpg"
+    },
+    "fit": "space",
+    "sapling_egp": 415,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=206",
+      "checked": "2026-11"
+    }
+  },
+  {
+    "id": "khaya",
+    "co2_kg": 35,
+    "name": {
+      "ar": "الكايا (الماهوجني الأفريقي)",
+      "en": "African Mahogany (Khaya)"
+    },
+    "sci": "Khaya senegalensis",
+    "desc": {
+      "ar": "شجرة ظل ضخمة دائمة الخضرة تُزرع على جانبي عدد من شوارع القاهرة والجيزة. خشبها قوي، وتاجها العالي يظلّل الشوارع الواسعة.",
+      "en": "A giant evergreen shade tree planted along a number of avenues in Cairo and Giza. Its timber is strong, and its tall crown shades wide streets."
+    },
+    "best": {
+      "ar": "الشوارع الواسعة والميادين",
+      "en": "Wide avenues and squares"
+    },
+    "height": {
+      "ar": "١٥–٢٥ م",
+      "en": "15–25 m"
+    },
+    "water": "medium",
+    "shade": "dense",
+    "growth": "medium",
+    "tags": [],
+    "image": "images/trees/khaya.jpg",
+    "credit": {
+      "artist": "Marco Schmidt",
+      "license": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Khaya_senegalensis_MS_2037.JPG"
+    },
+    "fit": "space",
+    "sapling_egp": 450,
+    "price_source": {
+      "estimate": true
+    }
+  },
+  {
+    "id": "casuarina",
+    "co2_kg": 20,
+    "name": {
+      "ar": "الكازورينا",
+      "en": "Casuarina"
+    },
+    "sci": "Casuarina equisetifolia",
+    "desc": {
+      "ar": "من أسرع الأشجار نموًا، وتُزرع بكثرة في مصر مصدّاتٍ للرياح على الطرق وحول الأراضي الزراعية. تتحمل الملوحة ورياح السواحل، وأوراقها إبرية تشبه الصنوبر.",
+      "en": "One of the fastest-growing trees, widely planted in Egypt as a windbreak along roads and around farmland. It tolerates salt and coastal winds, and its needle-like leaves look like a pine's."
+    },
+    "best": {
+      "ar": "مصدّات الرياح والطرق السريعة والساحل",
+      "en": "Windbreaks, highways and the coast"
+    },
+    "height": {
+      "ar": "١٥–٢٠ م",
+      "en": "15–20 m"
+    },
+    "water": "low",
+    "shade": "light",
+    "growth": "veryfast",
+    "tags": [],
+    "image": "images/trees/casuarina.jpg",
+    "credit": {
+      "artist": "P. Hughes",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aguadilla_-_Australian_pine_(Casuarina_equisetifolia).jpg"
+    },
+    "fit": "space",
+    "sapling_egp": 80,
+    "price_source": {
+      "url": "https://madmoon.net/product.php?p=42",
+      "checked": "2026-11"
+    }
+  }
+]
