@@ -103,7 +103,7 @@ text(s, 11.6, 7.0, 1.0, 0.25, f"1 / {TOTAL}", size=10, color=MINT, align=PP_ALIG
 # 02 PROBLEM -------------------------------------------------------------------------
 s = new(2, "Problem", "Companies pay for trees nobody can prove survived")
 for i, (big, small) in enumerate([("0.74 m²", "green space per person in Cairo, against the WHO's recommended 9 m²"),
-                                  ("8 of 13", "trees near our survey respondents' homes were lost: 6 removed, 2 dead from no water"),
+                                  ("~8M", "trees planted by the state's 100 Million Trees programme by May 2026, with no public survival tracking"),
                                   ("100%", "of companies listed on the Egyptian Exchange must publish ESG disclosures every year")]):
     x = 0.75 + i * 4.0
     box(s, x, 2.3, 3.75, 2.45, CARD)
@@ -112,7 +112,7 @@ for i, (big, small) in enumerate([("0.74 m²", "green space per person in Cairo,
 text(s, 0.75, 5.2, 11.8, 1.0, [[("Today the best proof a company can show is a planting-day photo. ", {"bold": True}),
                                  ("Who waters the tree in August, and is it alive next year? No one is paid to know.", {})]],
      size=19)
-source(s, "Sources: EnterpriseAM (Sep 2026), citing a 2022 study; Fasility survey, Nov 2026 (n = 13); Financial Regulatory Authority ESG disclosure rules")
+source(s, "Sources: EnterpriseAM (Sep 2026), citing a 2022 study; EnterpriseAM (Sep 2026) on 100 Million Trees; Financial Regulatory Authority ESG disclosure rules")
 
 # 03 WHY NOW -------------------------------------------------------------------------
 s = new(3, "Why now?", "Proof of survival has become the question", dark=True)
@@ -208,11 +208,11 @@ text(s, 0.75, 5.9, 11.8, 0.5, [[("Growth loop: ", {"bold": True}),
 source(s, "Base case, year 2 (2028), Fasility_Financial_Model.xlsx. Modelled, not yet validated in a paid pilot.")
 
 # 09 TRACTION ------------------------------------------------------------------------
-s = new(9, "Traction", "Tested with real people, and what's next")
+s = new(9, "Traction", "What we're testing with real people, and what's next")
 table(s, 0.75, 2.2, [3.3, 5.0, 3.55], [
     ("Test", "Result", "What it proves"),
-    ("Survey, Nov 2026 (13 respondents)", "8 of 13 trees near their homes were lost; nobody waters their own tree", "The survival problem is real and unowned"),
-    ("Same survey: heat in the last month", "8 of 13 changed their route or timing because of heat", "Shade changes behaviour"),
+    ("Customer survey / interviews", "[respondents] · [% whose last tree died] · [who waters it]", "Whether the survival problem is real and unowned"),
+    ("Heat and shade questions", "[% who changed route or timing because of heat]", "Whether shade changes behaviour"),
     ("Concierge offer test (Milestone 2)", "[claims] · [% planted with photo] · [% alive at 30 days]", "Whether individuals actually plant"),
     ("Company outreach", "[companies contacted] · [meetings] · [LOIs]", "Whether companies will pay for proof"),
 ], size=14, rowh=0.74)
