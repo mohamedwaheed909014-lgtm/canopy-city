@@ -193,24 +193,32 @@ table(s, 0.75, 2.2, [3.6, 3.6, 4.6], [
 source(s, "Sources: Egyptian Streets (Jul 2024) on Shagrha; Cairo Governorate and Ahram Online (Sep 2026) on Greening Cairo; The Media Line on 100 Million Trees")
 
 # 08 BUSINESS MODEL ------------------------------------------------------------------
-s = new(8, "Business model", "EGP 450 per verified tree, at a 47% gross margin")
-tiers = [("Pilot", "100 trees", "EGP 495 / tree"), ("Programme", "300+ trees a year", "EGP 450 / tree"),
-         ("Partner", "1,000+ trees + planting days", "EGP 20,000 / day"), ("Home care", "2 visits a month · street discount", "EGP 300+ / mo")]
-for i, (h, sub, p) in enumerate(tiers):
-    x = 0.75 + i * 3.0
-    box(s, x, 2.2, 2.8, 1.55, CARD)
-    text(s, x + 0.25, 2.35, 2.4, 0.35, h.upper(), size=12, bold=True, color=GREEN)
-    text(s, x + 0.25, 2.7, 2.4, 0.45, p, size=19, bold=True)
-    text(s, x + 0.25, 3.2, 2.4, 0.4, sub, size=13, color=GREY)
-for i, (big, small) in enumerate([("2.5 mo", "CAC payback: EGP 31,900 to win an account earning EGP 12,700 a month in gross profit"),
-                                  ("11.6×", "LTV to CAC, counting no more than 36 months of an account's gross profit"),
-                                  ("112%", "net revenue retention: more sites, employees and planting days each year")]):
-    x = 0.75 + i * 4.0
-    text(s, x, 4.05, 3.7, 0.75, big, size=38, bold=True, color=GREEN)
-    text(s, x, 4.85, 3.6, 0.9, small, size=14, color=GREY)
-text(s, 0.75, 5.9, 11.8, 0.5, [[("Growth loop: ", {"bold": True}),
-                                ("each account brings ~250 new planters a year, about EGP 37,500 of user acquisition the customer pays for.", {})]], size=15)
-source(s, "Base case, year 2 (2028), Fasility_Financial_Model.xlsx. Modelled, not yet validated in a paid pilot.")
+s = new(8, "Business model", "Trees for companies, care for homes")
+cols = [("COMPANIES SPONSOR TREES",
+         [("Pilot", "EGP 495 / tree", "100 trees"), ("Programme", "EGP 450 / tree", "300+ trees a year"),
+          ("Partner", "EGP 20k / day", "1,000+ trees + planting days")],
+         [("47%", "gross margin"), ("2.5 mo", "CAC payback"), ("11.6×", "LTV : CAC"), ("112%", "net revenue retention")]),
+        ("HOMES PAY FOR CARE",
+         [("Care", "EGP 300 / mo", "up to 5 trees · 2 visits"), ("Care Plus", "EGP 380 / mo", "up to 10 · + pruning, pests"),
+          ("Estate", "EGP 480 / mo", "10+ · agronomist report")],
+         [("55%", "care gross margin"), ("2.8 mo", "CAC payback"), ("4.5×", "LTV : CAC"), ("5%", "monthly churn")])]
+for c, (head, tiers, kpis) in enumerate(cols):
+    x0 = 0.75 + c * 6.05
+    text(s, x0, 2.05, 5.8, 0.3, head, size=13, bold=True, color=GREEN)
+    for i, (n, p, sub) in enumerate(tiers):
+        x = x0 + i * 1.95
+        box(s, x, 2.45, 1.82, 1.5, CARD)
+        text(s, x + 0.18, 2.58, 1.5, 0.3, n, size=12, bold=True, color=GREY)
+        text(s, x + 0.18, 2.9, 1.6, 0.4, p, size=15, bold=True)
+        text(s, x + 0.18, 3.35, 1.5, 0.55, sub, size=11, color=GREY)
+    for i, (big, small) in enumerate(kpis):
+        x = x0 + i * 1.47
+        text(s, x, 4.2, 1.45, 0.55, big, size=24, bold=True, color=GREEN)
+        text(s, x, 4.8, 1.4, 0.4, small, size=12, color=GREY)
+text(s, 0.75, 5.45, 11.8, 0.9, [[("How they connect: ", {"bold": True}),
+                                 ("company-sponsored trees and planting days bring new homes in; one-time planting (EGP 350–550 + sapling) "
+                                  "leads to care, and neighbours on the same street get a discount.", {})]], size=15)
+source(s, "Company stream: Fasility_Financial_Model.xlsx, base case year 2. Home stream: Milestone 3 model, base case year 1. Modelled, not yet validated.")
 
 # 09 TRACTION ------------------------------------------------------------------------
 s = new(9, "Traction", "What we're testing with real people, and what's next")
