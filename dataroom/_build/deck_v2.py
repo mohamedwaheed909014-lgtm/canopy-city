@@ -131,20 +131,20 @@ table(s, 0.75, 2.25, [6.1, 5.75], [
 ], size=15, header_color=RGBColor(0xC9, 0xD8, 0xCF), body_color=WHITE, rowh=0.78, dark=True)
 source(s, "Sources: Ahram Online (Sep 2026); EnterpriseAM (Sep 2026); Financial Regulatory Authority; Chambers ESG guide 2025", dark=True)
 
-# 04 SOLUTION / WHY US --------------------------------------------------------------
-s = new(4, "Solution · Why us", "Agronomists, community and care that keeps trees alive")
-why = [("Agriculture experts", "Our team of agronomists picks the right species for each street and diagnoses problems early"),
-       ("Community events", "Planting days bring volunteers to learn and practise agriculture, and turn neighbours into tree keepers"),
-       ("Street discount", "When more than one home on the same street joins, every home pays less: [x]% off per neighbour"),
-       ("Care subscription", "We visit twice a month: correct irrigation, pest control and fixing problems before the tree suffers")]
-for i, (h, b) in enumerate(why):
-    x = 0.75 + i * 3.0
-    box(s, x, 2.3, 2.8, 2.95, CARD)
-    text(s, x + 0.3, 2.5, 1, 0.5, f"0{i+1}", size=24, bold=True, color=ORANGE)
-    text(s, x + 0.3, 3.0, 2.3, 0.7, h, size=17, bold=True)
-    text(s, x + 0.3, 3.7, 2.3, 1.5, b, size=14, color=GREY)
-text(s, 0.75, 5.65, 11.8, 0.9, [[("Companies sponsor the trees and the events; ", {"bold": True}),
-                                 ("homes pay for care; every tree's survival is checked by photo and GPS.", {})]], size=19)
+# 04 SOLUTION ------------------------------------------------------------------------
+s = new(4, "Solution", "We plant the right tree on your street, and keep it alive")
+steps = [("01", "Companies sponsor trees", "A paid pilot of 100 trees, then a yearly programme, plus planting days for their staff"),
+         ("02", "Neighbours plant them", "Each home gets a sapling matched to its space, sun and water, planted on its own street"),
+         ("03", "We keep each one alive", "Care visits, plus photo + GPS checks at 30 and 90 days. Dead trees are replaced free")]
+for i, (n, h, b) in enumerate(steps):
+    x = 0.75 + i * 4.0
+    box(s, x, 2.3, 3.75, 2.75, CARD)
+    text(s, x + 0.3, 2.5, 1, 0.5, n, size=26, bold=True, color=ORANGE)
+    text(s, x + 0.3, 3.05, 3.2, 0.4, h, size=17, bold=True)
+    text(s, x + 0.3, 3.5, 3.2, 1.5, b, size=14, color=GREY)
+    if i < 2: text(s, x + 3.77, 3.45, 0.25, 0.4, "→", size=20, color=GREEN, align=PP_ALIGN.CENTER)
+text(s, 0.75, 5.55, 11.8, 0.9, [[("The company ", {}), ("gets an ESG-ready survival report. ", {"bold": True}),
+                                 ("The home gets a tree that fits. The city gets shade that lasts.", {})]], size=19)
 
 # 05 PRODUCT -------------------------------------------------------------------------
 s = new(5, "Product", "One app for planters, one dashboard for companies")
@@ -188,7 +188,7 @@ table(s, 0.75, 2.2, [3.6, 3.6, 4.6], [
     ("Greening Cairo (Sep 2026)", "Government, with citizen initiatives", "Roads and state land, not your street or garden"),
     ("Shagrha (youth NGO)", "Ministries, EU, CSR (e.g. DHL, Schindler)", "Planting campaigns, not regular care visits"),
     ("Freelance gardeners, landscaping firms", "Homeowners and compounds", "Irregular visits, no records, no agronomist"),
-    ("Fasility", "Companies + homeowners", "Agronomist-led care twice a month, on your street"),
+    ("Fasility", "Companies + homeowners", "Expert-led care twice a month, on your street"),
 ], size=14, rowh=0.7, hilite_last=True)
 source(s, "Sources: Egyptian Streets (Jul 2024) on Shagrha; Cairo Governorate and Ahram Online (Sep 2026) on Greening Cairo; The Media Line on 100 Million Trees")
 
@@ -226,28 +226,20 @@ text(s, 1.05, 5.65, 11.3, 0.85, [[("Next milestone  ", {"bold": True, "color": G
                                   ("first paid 100-tree pilot signed by ", {}), ("[date]", {"bold": True, "color": ORANGE})]],
      size=17, anchor=MSO_ANCHOR.MIDDLE)
 
-# 10 TEAM ----------------------------------------------------------------------------
-s = new(10, "Team", "Agriculture experts who build communities")
-people = [("Mohamed Waheed", "CEO · sales and fundraising", "[Experience, e.g. built fasilty.vercel.app]"),
-          ("[Co-founder name]", "CTO · app and verification", "[Relevant experience]"),
-          ("[Agronomist name]", "Head of agronomy · care visits", "[Degree / years in agriculture]")]
-for i, (n, r, e) in enumerate(people):
-    x = 0.75 + i * 4.0
-    box(s, x, 2.3, 3.75, 2.6, CARD)
-    circ = s.shapes.add_shape(MSO_SHAPE.OVAL, Inches(x + 0.3), Inches(2.55), Inches(0.75), Inches(0.75))
-    circ.fill.solid(); circ.fill.fore_color.rgb = GREEN; circ.line.fill.background()
-    initials = "".join(w[0] for w in n.split()[:2]) if not n.startswith("[") else "?"
-    circ.text_frame.word_wrap = False
-    for m in ('margin_left','margin_right'): setattr(circ.text_frame, m, 0)
-    circ.text_frame.text = initials
-    p = circ.text_frame.paragraphs[0]; p.alignment = PP_ALIGN.CENTER
-    p.runs[0].font.size = Pt(18); p.runs[0].font.bold = True; p.runs[0].font.color.rgb = WHITE; p.runs[0].font.name = FONT
-    text(s, x + 0.3, 3.5, 3.2, 0.4, n, size=18, bold=True, color=ORANGE if n.startswith("[") else INK)
-    text(s, x + 0.3, 3.9, 3.2, 0.35, r, size=14, color=GREEN, bold=True)
-    text(s, x + 0.3, 4.3, 3.2, 0.6, e, size=13, color=ORANGE, bold=True)
-text(s, 0.75, 5.4, 11.8, 0.9, [[("Hiring with the round: ", {"bold": True}),
-                                ("a B2B account executive and care-visit technicians.  ", {}),
-                                ("Advisors: ", {"bold": True}), ("[name, role]", {"bold": True, "color": ORANGE})]], size=16)
+# 10 WHY US --------------------------------------------------------------------------
+s = new(10, "Why us", "Experts, community and care that keep trees alive")
+why = [("Agriculture experts", "Our team of agriculture experts picks the right species for each street and spots problems before the tree suffers"),
+       ("Community events", "Planting events bring volunteers to learn and practise agriculture, turning neighbours into tree keepers"),
+       ("Street discount", "When more than one home on the same street subscribes, each one pays less: [x]% off per neighbour"),
+       ("Care subscription", "We visit twice a month: we irrigate correctly, add pesticides when needed and fix any problem early")]
+for i, (h, b) in enumerate(why):
+    x = 0.75 + i * 3.0
+    box(s, x, 2.3, 2.8, 3.3, CARD)
+    text(s, x + 0.3, 2.5, 1, 0.5, f"0{i+1}", size=24, bold=True, color=ORANGE)
+    text(s, x + 0.3, 3.05, 2.3, 0.7, h, size=18, bold=True)
+    text(s, x + 0.3, 3.95, 2.3, 1.6, b, size=14, color=GREY)
+text(s, 0.75, 5.95, 11.8, 0.6, [[("Planting is easy. ", {"bold": True}),
+                                 ("Keeping a tree alive through a Cairo summer is the hard part, and it's what we do.", {})]], size=18)
 
 # 11 FINANCIALS ----------------------------------------------------------------------
 s = new(11, "Financials", "Break-even in month 30 on EGP 5M (base case)")
