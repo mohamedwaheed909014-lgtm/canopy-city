@@ -195,13 +195,13 @@ source(s, "Sources: Egyptian Streets (Jul 2024) on Shagrha; Cairo Governorate an
 # 08 BUSINESS MODEL ------------------------------------------------------------------
 s = new(8, "Business model", "Trees for companies, care for homes")
 cols = [("COMPANIES SPONSOR TREES",
-         [("Pilot", "EGP 495 / tree", "100 trees"), ("Programme", "EGP 450 / tree", "300+ trees a year"),
-          ("Partner", "EGP 20k / day", "1,000+ trees + planting days")],
-         [("47%", "gross margin"), ("2.5 mo", "CAC payback"), ("11.6×", "LTV : CAC"), ("112%", "net revenue retention")]),
+         [("Pilot", "EGP 450 / tree", "100 trees"), ("Programme", "EGP 400 / tree", "300+ trees a year"),
+          ("Partner", "EGP 15k / day", "1,000+ trees + planting days")],
+         [("31%", "gross margin"), ("8 mo", "CAC payback"), ("3.8×", "LTV : CAC"), ("60%", "renew each year")]),
         ("HOMES PAY FOR CARE",
-         [("Care", "EGP 300 / mo", "up to 5 trees · 2 visits"), ("Care Plus", "EGP 380 / mo", "up to 10 · + pruning, pests"),
-          ("Estate", "EGP 480 / mo", "10+ · agronomist report")],
-         [("55%", "care gross margin"), ("2.8 mo", "CAC payback"), ("4.5×", "LTV : CAC"), ("5%", "monthly churn")])]
+         [("Care", "EGP 350 / mo", "up to 5 trees · 2 visits"), ("Care Plus", "EGP 450 / mo", "up to 10 · + pruning, pests"),
+          ("Estate", "EGP 600 / mo", "10+ · agronomist report")],
+         [("40%", "care gross margin"), ("4.3 mo", "CAC payback"), ("3.9×", "LTV : CAC"), ("6%", "monthly churn")])]
 for c, (head, tiers, kpis) in enumerate(cols):
     x0 = 0.75 + c * 6.05
     text(s, x0, 2.05, 5.8, 0.3, head, size=13, bold=True, color=GREEN)
@@ -218,7 +218,7 @@ for c, (head, tiers, kpis) in enumerate(cols):
 text(s, 0.75, 5.45, 11.8, 0.9, [[("How they connect: ", {"bold": True}),
                                  ("company-sponsored trees and planting days bring new homes in; one-time planting (EGP 350–550 + sapling) "
                                   "leads to care, and neighbours on the same street get a discount.", {})]], size=15)
-source(s, "Company stream: Fasility_Financial_Model.xlsx, base case year 2. Home stream: Milestone 3 model, base case year 1. Modelled, not yet validated.")
+source(s, "Conservative Egypt 2026 assumptions: technician EGP 70 a visit, sapling EGP 80, 25% replacement reserve, CAC EGP 25k per company / EGP 600 per home, VAT 14%. Not yet validated.")
 
 # 09 TRACTION ------------------------------------------------------------------------
 s = new(9, "Traction", "What we're testing with real people, and what's next")
