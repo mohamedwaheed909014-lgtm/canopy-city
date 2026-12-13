@@ -85,34 +85,40 @@ def table(s, x, y, colw, rows, size=13, header_color=GREY, body_color=INK, rowh=
     return yy
 
 
-# 01 VISION (cover + hook) ------------------------------------------------------------
+# 01 VISION (simple hook) -----------------------------------------------------------
+import math
 s = prs.slides.add_slide(prs.slide_layouts[6]); bg(s, DARK)
 text(s, 0.75, 0.7, 9, 0.3, "FASILITY  ·  DEMO DAY  ·  DECEMBER 2026", size=13, bold=True, color=MINT)
-text(s, 0.75, 1.45, 11.8, 2.6, ["Egypt plants millions of trees.", [("Nobody can tell you how many are still alive.", {"color": MINT})]],
-     size=48, bold=True, color=WHITE, spacing=1.0)
-text(s, 0.75, 4.35, 11.2, 1.0, "Fasility lets companies pay only for trees that survive: planted by young Cairenes on their own streets, "
-     "checked by photo and GPS at 30 and 90 days.", size=20, color=RGBColor(0xC9, 0xD8, 0xCF))
-box(s, 0.75, 5.6, 7.6, 0.75, DCARD)
-text(s, 1.0, 5.6, 7.2, 0.75, [[("Our vision  ", {"bold": True, "color": MINT}),
-                               ("every tree paid for in Egypt is a tree still standing", {"color": WHITE})]],
-     size=16, anchor=MSO_ANCHOR.MIDDLE)
+text(s, 0.75, 1.6, 7.0, 3.2, ["Cairo has 0.74\u00a0m² of green space per person.",
+                               [("The WHO recommends 9\u00a0m².", {"color": MINT})]], size=38, bold=True, color=WHITE, spacing=1.0)
+text(s, 0.75, 5.0, 6.8, 0.9, "Fasility plants trees on your street, and keeps them alive.", size=22,
+     color=RGBColor(0xC9, 0xD8, 0xCF))
+# area-true squares: 9 m² vs 0.74 m²
+big = 3.6; small = big * math.sqrt(0.74 / 9)
+bx, by = 8.6, 1.6
+sq = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(bx), Inches(by), Inches(big), Inches(big))
+sq.fill.background(); sq.line.color.rgb = MINT; sq.line.width = Pt(2); sq.line.dash_style = 4
+sq2 = box(s, bx, by + big - small, small, small, MINT, radius=False)
+text(s, bx + small + 0.15, by + big - 0.45, 2.4, 0.4, "0.74 m²  Cairo", size=15, bold=True, color=MINT)
+text(s, bx, by + 0.15, big - 0.15, 0.4, "9 m²  WHO", size=15, bold=True, color=WHITE, align=PP_ALIGN.RIGHT)
+text(s, bx, by + big + 0.15, big, 0.3, "Squares drawn to scale", size=11, color=RGBColor(0xC9, 0xD8, 0xCF))
 text(s, 0.75, 6.85, 11, 0.3, "Mohamed Waheed (CEO) and co-founders  ·  CSEN1096 Business of Software, GUC", size=12,
      color=RGBColor(0xC9, 0xD8, 0xCF))
 text(s, 11.6, 7.0, 1.0, 0.25, f"1 / {TOTAL}", size=10, color=MINT, align=PP_ALIGN.RIGHT)
 
 # 02 PROBLEM -------------------------------------------------------------------------
-s = new(2, "Problem", "Companies pay for trees nobody can prove survived")
-for i, (big, small) in enumerate([("0.74 m²", "green space per person in Cairo, against the WHO's recommended 9 m²"),
-                                  ("~8M", "trees planted by the state's 100 Million Trees programme by May 2026, with no public survival tracking"),
-                                  ("100%", "of companies listed on the Egyptian Exchange must publish ESG disclosures every year")]):
+s = new(2, "Problem", "Greening initiatives stall without companies and people")
+for i, (big, small) in enumerate([("Funding", "Planting depends on government budgets or one-off CSR donations, so programmes stop when the money does"),
+                                  ("Participation", "A young tree needs neighbours who water and protect it; few programmes keep residents involved after planting day"),
+                                  ("Aftercare", "Nobody owns the tree once it is planted. The state is only now testing a system to count and tag its trees")]):
     x = 0.75 + i * 4.0
-    box(s, x, 2.3, 3.75, 2.45, CARD)
-    text(s, x + 0.3, 2.5, 3.3, 0.9, big, size=48, bold=True, color=GREEN)
-    text(s, x + 0.3, 3.5, 3.2, 1.2, small, size=15, color=GREY)
-text(s, 0.75, 5.2, 11.8, 1.0, [[("Today the best proof a company can show is a planting-day photo. ", {"bold": True}),
-                                 ("Who waters the tree in August, and is it alive next year? No one is paid to know.", {})]],
-     size=19)
-source(s, "Sources: EnterpriseAM (Sep 2026), citing a 2022 study; EnterpriseAM (Sep 2026) on 100 Million Trees; Financial Regulatory Authority ESG disclosure rules")
+    box(s, x, 2.3, 3.75, 2.55, CARD)
+    text(s, x + 0.3, 2.5, 3.3, 0.6, big, size=28, bold=True, color=GREEN)
+    text(s, x + 0.3, 3.2, 3.2, 1.6, small, size=15, color=GREY)
+text(s, 0.75, 5.25, 11.8, 1.1, [[("Meanwhile, Cairo keeps losing trees. ", {"bold": True}),
+                                 ("The September 2026 tree-felling uproar led the government to order a halt to cutting in new cities "
+                                  "and launch \"Greening Cairo\".", {})]], size=18)
+source(s, "Sources: EnterpriseAM (Sep 2026); The Media Line on 100 Million Trees; Ahram Online (Sep 2026); Egypt Today on Greening Greater Cairo")
 
 # 03 WHY NOW -------------------------------------------------------------------------
 s = new(3, "Why now?", "Proof of survival has become the question", dark=True)
@@ -125,20 +131,20 @@ table(s, 0.75, 2.25, [6.1, 5.75], [
 ], size=15, header_color=RGBColor(0xC9, 0xD8, 0xCF), body_color=WHITE, rowh=0.78, dark=True)
 source(s, "Sources: Ahram Online (Sep 2026); EnterpriseAM (Sep 2026); Financial Regulatory Authority; Chambers ESG guide 2025", dark=True)
 
-# 04 SOLUTION ------------------------------------------------------------------------
-s = new(4, "Solution", "Verified surviving trees, billed one by one")
-steps = [("01", "A company funds trees", "A paid pilot of 100 trees, then a yearly programme of about 40 trees a month"),
-         ("02", "Young people plant them", "Each user gets a free sapling matched to their space, sun and water, on their own street"),
-         ("03", "We prove each one lives", "Photo + GPS at planting, 30 and 90 days. The company pays only for trees alive at 90 days; we replace the rest free")]
-for i, (n, h, b) in enumerate(steps):
-    x = 0.75 + i * 4.0
-    box(s, x, 2.3, 3.75, 2.75, CARD)
-    text(s, x + 0.3, 2.5, 1, 0.5, n, size=26, bold=True, color=ORANGE)
-    text(s, x + 0.3, 3.05, 3.2, 0.4, h, size=17, bold=True)
-    text(s, x + 0.3, 3.5, 3.2, 1.5, b, size=14, color=GREY)
-    if i < 2: text(s, x + 3.77, 3.45, 0.25, 0.4, "→", size=20, color=GREEN, align=PP_ALIGN.CENTER)
-text(s, 0.75, 5.55, 11.8, 0.9, [[("The company ", {}), ("gets an ESG-ready survival report. ", {"bold": True}),
-                                 ("The planter gets a tree that fits. The city gets shade that lasts.", {})]], size=19)
+# 04 SOLUTION / WHY US --------------------------------------------------------------
+s = new(4, "Solution · Why us", "Agronomists, community and care that keeps trees alive")
+why = [("Agriculture experts", "Our team of agronomists picks the right species for each street and diagnoses problems early"),
+       ("Community events", "Planting days bring volunteers to learn and practise agriculture, and turn neighbours into tree keepers"),
+       ("Street discount", "When more than one home on the same street joins, every home pays less: [x]% off per neighbour"),
+       ("Care subscription", "We visit twice a month: correct irrigation, pest control and fixing problems before the tree suffers")]
+for i, (h, b) in enumerate(why):
+    x = 0.75 + i * 3.0
+    box(s, x, 2.3, 2.8, 2.95, CARD)
+    text(s, x + 0.3, 2.5, 1, 0.5, f"0{i+1}", size=24, bold=True, color=ORANGE)
+    text(s, x + 0.3, 3.0, 2.3, 0.7, h, size=17, bold=True)
+    text(s, x + 0.3, 3.7, 2.3, 1.5, b, size=14, color=GREY)
+text(s, 0.75, 5.65, 11.8, 0.9, [[("Companies sponsor the trees and the events; ", {"bold": True}),
+                                 ("homes pay for care; every tree's survival is checked by photo and GPS.", {})]], size=19)
 
 # 05 PRODUCT -------------------------------------------------------------------------
 s = new(5, "Product", "One app for planters, one dashboard for companies")
@@ -175,22 +181,21 @@ text(s, 0.75, 5.3, 11.8, 1.0, [[("How we got here: ", {"bold": True}),
 source(s, "Bottom-up sizing from Fasility_Financial_Model.xlsx (base case). The individual-planter side is free to users and not counted here.")
 
 # 07 COMPETITION ---------------------------------------------------------------------
-s = new(7, "Competition", "The only option we found that bills per tree alive")
-table(s, 0.75, 2.2, [3.0, 3.2, 2.9, 2.75], [
-    ("Alternative", "Proof each tree survives", "Where the trees are", "Price to the company"),
-    ("Planting days, NGO donations", "No: a photo on the day", "Public land, once", "Event cost or donation"),
-    ("100 Million Trees (state)", "No public tracking", "Roads and public sites", "Not for sale; ~EGP 30 a tree"),
-    ("Remote platforms (e.g. Treedom)", "Photos and GPS", "Abroad; staff never see them", "About EUR 15–50 a tree"),
-    ("Landscaping firms", "Contract, not per tree", "The company's own sites", "Project pricing"),
-    ("Fasility", "Photo + GPS per tree; billed at 90 days", "Employees' and users' own streets", "EGP 450 per verified tree"),
-], size=14, rowh=0.68, hilite_last=True)
-text(s, 0.75, 6.35, 11.8, 0.5, [[("Our edge: ", {"bold": True, "color": GREEN}),
-                                 ("survival data per species and street, which gets better with every tree we track.", {})]], size=15)
+s = new(7, "Competition", "Egyptian initiatives plant trees. We keep them alive.")
+table(s, 0.75, 2.2, [3.6, 3.6, 4.6], [
+    ("Who", "Who funds it", "What's missing"),
+    ("100 Million Trees (state, since 2022)", "Government", "Public roads and sites; tree tagging only now being tested"),
+    ("Greening Cairo (Sep 2026)", "Government, with citizen initiatives", "Roads and state land, not your street or garden"),
+    ("Shagrha (youth NGO)", "Ministries, EU, CSR (e.g. DHL, Schindler)", "Planting campaigns, not regular care visits"),
+    ("Freelance gardeners, landscaping firms", "Homeowners and compounds", "Irregular visits, no records, no agronomist"),
+    ("Fasility", "Companies + homeowners", "Agronomist-led care twice a month, on your street"),
+], size=14, rowh=0.7, hilite_last=True)
+source(s, "Sources: Egyptian Streets (Jul 2024) on Shagrha; Cairo Governorate and Ahram Online (Sep 2026) on Greening Cairo; The Media Line on 100 Million Trees")
 
 # 08 BUSINESS MODEL ------------------------------------------------------------------
 s = new(8, "Business model", "EGP 450 per verified tree, at a 47% gross margin")
 tiers = [("Pilot", "100 trees", "EGP 495 / tree"), ("Programme", "300+ trees a year", "EGP 450 / tree"),
-         ("Partner", "1,000+ trees + planting days", "EGP 20,000 / day"), ("Planters", "15% commission + EGP 49 Plus plan", "Free sapling")]
+         ("Partner", "1,000+ trees + planting days", "EGP 20,000 / day"), ("Home care", "2 visits a month · street discount", "EGP 300+ / mo")]
 for i, (h, sub, p) in enumerate(tiers):
     x = 0.75 + i * 3.0
     box(s, x, 2.2, 2.8, 1.55, CARD)
@@ -222,10 +227,10 @@ text(s, 1.05, 5.65, 11.3, 0.85, [[("Next milestone  ", {"bold": True, "color": G
      size=17, anchor=MSO_ANCHOR.MIDDLE)
 
 # 10 TEAM ----------------------------------------------------------------------------
-s = new(10, "Team", "Builders who live on the streets we plant")
+s = new(10, "Team", "Agriculture experts who build communities")
 people = [("Mohamed Waheed", "CEO · sales and fundraising", "[Experience, e.g. built fasilty.vercel.app]"),
           ("[Co-founder name]", "CTO · app and verification", "[Relevant experience]"),
-          ("[Co-founder name]", "COO · nurseries and planting", "[Relevant experience]")]
+          ("[Agronomist name]", "Head of agronomy · care visits", "[Degree / years in agriculture]")]
 for i, (n, r, e) in enumerate(people):
     x = 0.75 + i * 4.0
     box(s, x, 2.3, 3.75, 2.6, CARD)
@@ -241,7 +246,7 @@ for i, (n, r, e) in enumerate(people):
     text(s, x + 0.3, 3.9, 3.2, 0.35, r, size=14, color=GREEN, bold=True)
     text(s, x + 0.3, 4.3, 3.2, 0.6, e, size=13, color=ORANGE, bold=True)
 text(s, 0.75, 5.4, 11.8, 0.9, [[("Hiring with the round: ", {"bold": True}),
-                                ("a B2B account executive and a field operations lead.  ", {}),
+                                ("a B2B account executive and care-visit technicians.  ", {}),
                                 ("Advisors: ", {"bold": True}), ("[name, role]", {"bold": True, "color": ORANGE})]], size=16)
 
 # 11 FINANCIALS ----------------------------------------------------------------------
